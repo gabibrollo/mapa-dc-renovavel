@@ -1,0 +1,7 @@
+[server]
+# só neste computador
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false

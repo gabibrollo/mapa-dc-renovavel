@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.html
+# segredos
+.env
+.streamlit/secrets.toml
+# base baixada da ANEEL (oferta.py baixa de novo)
+dados/
+# atalho com caminhos deste computador
+*.lnk
